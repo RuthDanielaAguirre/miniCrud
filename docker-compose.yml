@@ -1,0 +1,10 @@
+services:
+  web:
+    container_name: mini_crud_ajax
+    build: .
+    ports:
+      - "${PORT}:80"
+    volumes:
+      - ./src:/var/www/html
+    environment:
+      - PHP_DISPLAY_ERRORS=On

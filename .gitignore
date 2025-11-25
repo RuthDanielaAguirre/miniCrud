@@ -1,0 +1,33 @@
+cat > .gitignore << 'EOF'
+# Datos sensibles
+src/storage/data.json
+.env
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+vendor/
+composer.phar
+composer.lock
+
+# Backups
+*.bak
+*.backup
+EOF
